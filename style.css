@@ -1,0 +1,230 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Solway", serif;
+  align-items: center;
+}
+
+nav {
+  margin-left: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+nav img {
+  width: 150px;
+}
+nav li {
+  display: inline;
+  margin-right: 20px;
+}
+nav a {
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+  font-weight: 600;
+}
+/* pseudo class */
+nav a:hover {
+  color: red;
+  text-decoration: underline;
+}
+#home {
+  margin: 100px 00px 0px 100px;
+  /* top right bottom left */
+  position: relative;
+  height: 70vh;
+}
+.home-contents h1 {
+  font-family: "Pacifico", cursive;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+.home-contents {
+  width: 38%;
+}
+.home-contents p {
+  text-align: justify;
+  margin-bottom: 15px;
+}
+.home-contents a {
+  text-decoration: none;
+  background-color: black;
+  padding: 8px;
+  color: white;
+  border-radius: 7px;
+}
+.secondName {
+  color: rgba(199, 199, 7, 0.801);
+  font-family: "Pacifico", cursive;
+}
+
+.home-img {
+  width: 60%;
+  /* changed from percentage to vh */
+  height: 73vh;
+  position: absolute;
+  right: 0px;
+  top: -100px;
+}
+.groupImage {
+  position: absolute;
+  height: 100%;
+  left: 0;
+  top: 0;
+  transition: left 3s, top 5s;
+}
+.home-img:hover #girl {
+  left: -50px;
+}
+.home-img:hover #shape {
+  top: -50px;
+}
+#about {
+  margin-left: 100px;
+}
+.main-head {
+  text-align: center;
+}
+.sub-head {
+  text-align: center;
+  color: green;
+}
+.about-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+}
+.about-image img {
+  width: 80%;
+}
+.about-contents p {
+  text-align: justify;
+  font-size: large;
+  margin-bottom: 20px;
+  width: 80%;
+}
+.about-contents ul {
+  list-style: none;
+  font-size: large;
+}
+.about-contents li {
+  margin: 10px;
+}
+#skills {
+  margin-left: 100px;
+  margin-top: 60px;
+}
+.skills-image img{
+    margin-left: 100px;
+    margin-top: -50px;
+}
+
+.chart-container{
+  padding-top: -30px;
+}
+.skills-container {
+  display: grid;
+  grid-template-columns: auto auto;
+  margin-top: 75px;
+  gap: 250px;
+  
+}
+.contact-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+.contact-container i {
+  font-size: 35px;
+}
+.bars {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+.base-bar {
+  background-color: black;
+  height: 0.5rem;
+  width: 100%;
+  border-radius: 0.7rem; /*  root em  appro 16px */
+  position: absolute;
+  top: 30px;
+}
+.htmlbar {
+  background-color: orange;
+  width: 89%;
+  position: absolute;
+
+}
+.cssbar{
+    background-color: orange;
+    width: 79%;
+    position: absolute;
+
+}
+.jsbar{
+    background-color: orange;
+    width: 92%;
+    position: absolute;
+
+}
+.Reactbar{
+    background-color: orange;
+    width: 82%;
+    position: absolute;
+}
+.icon-container{
+   padding: 20px;
+}
+.icon-container a{
+    color: black;
+}
+.icon-container:hover{
+    background-image: linear-gradient(to right,rgb(199, 55, 55),yellow);
+    border-radius: 50%;
+    /* animation-name: rotate;
+    animation-duration: 4s; */
+    animation: rotate 4s;
+}
+@keyframes rotate {
+    0%{
+        transform: rotate(30deg);
+        background-image: linear-gradient(to bottom,rgb(199, 55, 55),yellow);
+    }
+    25%{
+        transform: rotate(-30deg);
+        background-image: linear-gradient(to left,rgb(199, 55, 55),yellow);
+    }
+    50%{
+        transform: rotate(30deg);
+        background-image: linear-gradient(to top,rgb(199, 55, 55),yellow);
+    }
+    100%{
+        transform: rotate(-30deg);
+        background-image: linear-gradient(to right,rgb(199, 55, 55),yellow);
+    }
+    
+}
+footer p{
+  text-align: center;
+  font-weight: 600;
+  margin-top: 70px;
+}
+footer div{
+  float:right;
+  margin-right: 15px;
+}
+html{
+  scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+  width: 10px;
+}
+::-webkit-scrollbar-track{
+  background-color: rgb(177, 222, 222);
+}
+::-webkit-scrollbar-thumb{
+  background-color: yellow;
+  border-radius: 10px;
+}
